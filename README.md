@@ -46,7 +46,7 @@ Additionally, the dashboard includes interactive slicers and a timeline for:
 
 **Priority Improvement Areas:** The three most frequently recommended improvements indicate where service enhancements should be prioritised to strengthen the customer shopping experience.
 
-This dashboard therefore serves as a crucial tool for Amazon’s management team, providing clear, actionable insights that drive informed decision-making and strategic planning.
+This dashboard serves as a crucial tool for Amazon’s management team, providing clear, actionable insights to support informed decision-making and strategic planning.
 
 
 **Dashboard Overview**
@@ -104,7 +104,7 @@ This dashboard gives management a clear view of footwear sales performance. It h
 **Dashboard Overview:**
 
 ![Global_Sports_Footware](Global_Sports_Footware3.PNG)
-[Global_Sports_Footware_Data_Manipulation](https://github.com/godlivesafua-eng/godlivesafua-eng.github.io/blob/main/GLOBAL_SPORTS_FOOTWARE_SALES3.xlsx)
+[Global_Sports_Footware_Data_Analytics](https://github.com/godlivesafua-eng/godlivesafua-eng.github.io/blob/main/GLOBAL_SPORTS_FOOTWARE_SALES3.xlsx)
 
 
 
@@ -148,7 +148,7 @@ Overall, the dashboard gives Stakeholders a clear view of sales performance. It 
 
 **Dashboard Overview:**
 
-![USA_Warehouse_Retail](USA_Warehouse_Retail.PNG) [USA_Warehouse_And_Retail_Data_Interrogation_And_Manipulation]()
+![USA_Warehouse_Retail](USA_Warehouse_Retail.PNG) [USA_Warehouse_And_Retail_Data_Interrogation_And_Manipulation](https://docs.google.com/spreadsheets/d/1TQ7ys5SYOsOOR-HhVDNIZCBptcvkGsqR/edit?usp=sharing&ouid=107292934176339056921&rtpof=true&sd=true)
 
 
 
@@ -167,7 +167,7 @@ Data Filtering (WHERE, HAVING, AND): Applied filters to select relevant data, in
 
 Data Source Specification (FROM): Specified the tables used as data sources for retrieval
 
-**Project Description:** The purpose of this project was to filter data to extract key information about cancer patients and support better services through informed decisions and facts. Information spanned from 
+**Project Description:** This project filtered data to extract key information about cancer patients and support better services through informed decisions and facts. Information spanned from 
 
 **Technology used:** SQL server
 
@@ -213,7 +213,7 @@ Overall, the dashboard gives stakeholders a simple view of Quebec’s housing ma
 
 **Dashboard Overview:**
 
-![Quebec_Housing](Quebec_Housing1.PNG)
+![Quebec_Housing](Quebec_Housing1.PNG) [Quebec_Housing_Interrogation_And_Manipulation](https://docs.google.com/spreadsheets/d/1TQ7ys5SYOsOOR-HhVDNIZCBptcvkGsqR/edit?usp=sharing&ouid=107292934176339056921&rtpof=true&sd=true)
 
 
 
@@ -259,4 +259,4 @@ Overall, the dashboard provides a clear summary of e-commerce sales across regio
 
 **Dashboard Overview:**
 
-![E-Commerce_Sales](E-Commerce_Sales2.PNG) [E-Commerce_Sales Analytics](https://drive.google.com/file/d/1k8F4ooDMq9JaIIc99AzvxJK0PDUfIEj6/view?usp=sharing)
+![E-Commerce_Sales](E-Commerce_Sales2.PNG) [E-Commerce_Sales Analytics](https://github.com/godlivesafua-eng/godlivesafua-eng.github.io/blob/main/ecommerce%20sales%20analytics1.pbix)

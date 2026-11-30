@@ -213,7 +213,7 @@ Overall, the dashboard gives stakeholders a simple view of Quebec’s housing ma
 
 **Dashboard Overview:**
 
-![Quebec_Housing](Quebec_Housing1.PNG) [Quebec_Housing_Interrogation_And_Manipulation](https://docs.google.com/spreadsheets/d/1TQ7ys5SYOsOOR-HhVDNIZCBptcvkGsqR/edit?usp=sharing&ouid=107292934176339056921&rtpof=true&sd=true)
+![Quebec_Housing](Quebec_Housing1.PNG) [Quebec_Housing_Data_Interrogation_And_Manipulation](https://docs.google.com/spreadsheets/d/1TQ7ys5SYOsOOR-HhVDNIZCBptcvkGsqR/edit?usp=sharing&ouid=107292934176339056921&rtpof=true&sd=true)
 
 
 
@@ -232,7 +232,7 @@ The dashboard includes the following features:
 
 **Quantity by Region and Product Category:** This chart compares the number of products sold across regions and product categories. This will help stakeholders make better inventory decisions across the regions.
 
-**Percentage of Product Sold by Category:** This chart shows the percentage of products sold in each category.
+**Percentage of Products Sold by Category:** This chart shows the percentage of products sold in each category.
 
 **Revenue by Region:** This chart compares the revenue generated across regions and helps stakeholders make informed decisions.
 

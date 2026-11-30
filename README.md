@@ -259,4 +259,4 @@ Overall, the dashboard provides a clear summary of e-commerce sales across regio
 
 **Dashboard Overview:**
 
-![E-Commerce_Sales](E-Commerce_Sales2.PNG)
+![E-Commerce_Sales](E-Commerce_Sales2.PNG) [E-Commerce_Sales Analytics](https://drive.google.com/file/d/1k8F4ooDMq9JaIIc99AzvxJK0PDUfIEj6/view?usp=sharing)
